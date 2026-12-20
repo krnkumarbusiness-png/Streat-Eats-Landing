@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://app.streateats.in/</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/founder.webp</image:loc>
+      <image:title>Karan Kumar — Founder &amp; CEO of Streat Eats Haldwani</image:title>
+      <image:caption>Karan Kumar, Founder and CEO of Streat Eats in Haldwani, Uttarakhand</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://app.streateats.in/co%20founder.jpeg</image:loc>
+      <image:title>Lokesh Paneru — Co-Founder &amp; Head of Operations of Streat Eats Haldwani</image:title>
+      <image:caption>Lokesh Paneru, Co-Founder and Head of Operations at Streat Eats in Haldwani, Uttarakhand</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://app.streateats.in/streat_eats_cart.jpg</image:loc>
+      <image:title>Streat Eats 1st Official Food Cart — Haldwani</image:title>
+      <image:caption>Haldwani's 1st official Streat Eats food cart serving fresh momos, noodles and pasta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://app.streateats.in/dog_donation_feeding.jpg</image:loc>
+      <image:title>Streat Paws Stray Dog Feeding Initiative — Haldwani</image:title>
+      <image:caption>Streat Eats volunteer feeding stray dogs in Haldwani, Uttarakhand</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://app.streateats.in/blogs.html</loc>
@@ -17,12 +38,22 @@
     <lastmod>2026-08-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/founder.webp</image:loc>
+      <image:title>Karan Kumar — Founder &amp; CEO of Streat Eats Haldwani</image:title>
+      <image:caption>Who Is Karan Kumar? The 21-Year-Old Founder Behind Streat Eats Haldwani</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://app.streateats.in/blog-lokesh-paneru.html</loc>
     <lastmod>2026-08-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/co%20founder.jpeg</image:loc>
+      <image:title>Lokesh Paneru — Co-Founder &amp; Head of Operations of Streat Eats Haldwani</image:title>
+      <image:caption>Lokesh Paneru: The Ground Force Behind Streat Eats' 30-Minute Delivery Promise</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://app.streateats.in/blog-how-streat-eats-works.html</loc>
@@ -47,6 +78,14 @@
     <lastmod>2026-08-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/founder.webp</image:loc>
+      <image:title>Karan Kumar — Founder &amp; CEO of Streat Eats Haldwani</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://app.streateats.in/co%20founder.jpeg</image:loc>
+      <image:title>Lokesh Paneru — Co-Founder &amp; Head of Operations of Streat Eats Haldwani</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://app.streateats.in/blog-best-momos-in-haldwani.html</loc>
@@ -131,11 +170,19 @@
     <lastmod>2026-06-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/founder.webp</image:loc>
+      <image:title>Karan Kumar — Software Architect &amp; Founder of Streat Eats Haldwani</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://app.streateats.in/blog-lokesh-paneru-operations-deepdive.html</loc>
     <lastmod>2026-06-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://app.streateats.in/co%20founder.jpeg</image:loc>
+      <image:title>Lokesh Paneru — Operations Head &amp; Co-Founder of Streat Eats Haldwani</image:title>
+    </image:image>
   </url>
 </urlset>
